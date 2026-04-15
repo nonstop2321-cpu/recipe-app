@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/recipe-app/static/css/main.dc43208f.css",
+    "main.js": "/recipe-app/static/js/main.99ffb98c.js",
+    "index.html": "/recipe-app/index.html",
+    "main.dc43208f.css.map": "/recipe-app/static/css/main.dc43208f.css.map",
+    "main.99ffb98c.js.map": "/recipe-app/static/js/main.99ffb98c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc43208f.css",
+    "static/js/main.99ffb98c.js"
+  ]
+}
